@@ -123,6 +123,7 @@ Open-source and commercial tools that enable GRC Engineering practices — polic
 | [**FAIR**](https://www.fairinstitute.org/what-is-fair) | Open standard decomposing risk into measurable factors (threat event frequency, vulnerability, loss magnitude). |
 | [**riskquant**](https://github.com/Netflix-Skunkworks/riskquant/) | Netflix's open-source library for quantifying risk via FAIR-based Monte Carlo simulations. |
 | [**GigaChad GRC**](https://github.com/grcengineering/gigachad-grc) | Open-source modular GRC platform for compliance (SOC 2, ISO 27001, HIPAA), risk registers, vendor assessments, and audits. AI-powered, containerized, self-hostable. |
+| [**ISMS Copilot**](https://www.ismscopilot.com/) | Specialized AI assistant for ISO 27001, SOC 2, NIS 2, GDPR, DORA, and related frameworks: policy drafting, gap analysis, control mapping, multi-client workspaces, optional EU AI mode. Free tools hub at [ismscopilot.com/resources](https://www.ismscopilot.com/resources). |
 | [**Corsair**](https://grcorsair.com/) | Signs compliance findings as W3C Verifiable Credentials (Ed25519 / JWT) so any party can verify integrity without trusted intermediaries. |
 | [**Gemara**](https://gemara.openssf.org/) | OpenSSF seven-layer logical model for automated GRC engineering — standardised, machine-readable schemas (CUE) for compliance interoperability. |
 | [**GRClanker**](https://www.grclanker.com/) | Spec-driven open-source AI GRC CLI — bring your own AI agent (Claude, Codex, Gemini…) to generate Go CLIs for FedRAMP, KEV, EPSS, SCF crosswalks. |
