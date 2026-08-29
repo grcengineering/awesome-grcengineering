@@ -134,6 +134,7 @@ Open-source and commercial tools that enable GRC Engineering practices — polic
 | [**How to Harden**](https://github.com/grcengineering/how-to-harden) | Community-developed open-source hardening guides focused on cloud services and integration / supply-chain attack prevention. |
 | [**Open Source Cybersecurity Training**](https://github.com/emreugurlu/open-security-training) | Free SCORM-compatible interactive security & privacy training modules — phishing, CEO fraud, secure coding, and more ([live demo](https://emreugurlu.github.io/open-security-training/)). |
 | [**GRC Engineering Lab Builder**](https://grc.engineering/grc_engineering_lab_builder/) | Static-site generator for hyper-personalized GRC engineering lab prompts (Claude, ChatGPT, Gemini-compatible) — [source](https://github.com/grcengineering/grc_engineering_lab_builder). |
+| [**Sentinel Scan CLI**](https://github.com/Ventrova/sentinel-scan-cli) | Open-source CLI that scans MCP servers and agentic AI tool manifests for tool poisoning, prompt injection surface, and rug-pulls; OWASP LLM Top 10-mapped findings for continuous AI-stack evidence. MIT. |
 
 ---
 
