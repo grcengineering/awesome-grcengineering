@@ -103,6 +103,7 @@ Open-source and commercial tools that enable GRC Engineering practices — polic
 
 | Tool | Description |
 |---|---|
+| [**Allowly Hiring Evidence**](https://allowly.ai/docs/solutions/hiring/) | Deterministic policy runner for structured employment screening. Evaluates selected fields under an approved policy, records linked reviews and corrections, and exports Hiring Decision Packs with signed records. |
 | [**Open Policy Agent (OPA)**](https://www.openpolicyagent.org/) | General-purpose policy engine for unified policy decisions across the cloud-native stack. |
 | [**Rego**](https://www.openpolicyagent.org/docs/policy-language) | OPA's declarative policy language. Enables Policy-as-Code evaluation in CI/CD pipelines. |
 | [**OPA Gatekeeper**](https://open-policy-agent.github.io/gatekeeper/website/) | Kubernetes admission controller built on OPA. Enforces Rego policies on cluster resources at admission time. |
