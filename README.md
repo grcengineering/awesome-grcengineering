@@ -134,6 +134,7 @@ Open-source and commercial tools that enable GRC Engineering practices — polic
 | [**How to Harden**](https://github.com/grcengineering/how-to-harden) | Community-developed open-source hardening guides focused on cloud services and integration / supply-chain attack prevention. |
 | [**Open Source Cybersecurity Training**](https://github.com/emreugurlu/open-security-training) | Free SCORM-compatible interactive security & privacy training modules — phishing, CEO fraud, secure coding, and more ([live demo](https://emreugurlu.github.io/open-security-training/)). |
 | [**GRC Engineering Lab Builder**](https://grc.engineering/grc_engineering_lab_builder/) | Static-site generator for hyper-personalized GRC engineering lab prompts (Claude, ChatGPT, Gemini-compatible) — [source](https://github.com/grcengineering/grc_engineering_lab_builder). |
+| [**PolicyCortex**](https://policycortex.com/) | Continuous cloud governance, policy-as-code approval gates, and SHA3-256 hash-chained evidence automation across NIST SP 800-53, NIST SP 800-171, CMMC, OSCAL 1.1.2, and eMASS ([public sample package](https://policycortex.com/sample-package), [MCP server](https://github.com/PolicyCortex/policycortex-mcp)). |
 
 ---
 
