@@ -133,6 +133,7 @@ Open-source and commercial tools that enable GRC Engineering practices — polic
 | [**Compliance to Policy (C2P)**](https://github.com/oscal-compass/compliance-to-policy) | Bridges OSCAL compliance-as-code with policy-as-code engines (Kyverno, OCM, Auditree); generates policies and ingests assessment results. |
 | [**How to Harden**](https://github.com/grcengineering/how-to-harden) | Community-developed open-source hardening guides focused on cloud services and integration / supply-chain attack prevention. |
 | [**Open Source Cybersecurity Training**](https://github.com/emreugurlu/open-security-training) | Free SCORM-compatible interactive security & privacy training modules — phishing, CEO fraud, secure coding, and more ([live demo](https://emreugurlu.github.io/open-security-training/)). |
+| [**Estreat NDPA MCP & Checklist**](https://github.com/NijTeck/estreat-ndpa-mcp) | Open-source, zero-dependency Python MCP server and machine-readable JSON checklist for Nigeria's NDPA 2023 and GAID 2025 Schedule 2 Compliance Audit Returns, 72-hour WAT breach deadlines, and DSAR rules ([checklist repo](https://github.com/NijTeck/ndpa-gaid-2025-checklist), [platform](https://estreat.ng/)). |
 | [**GRC Engineering Lab Builder**](https://grc.engineering/grc_engineering_lab_builder/) | Static-site generator for hyper-personalized GRC engineering lab prompts (Claude, ChatGPT, Gemini-compatible) — [source](https://github.com/grcengineering/grc_engineering_lab_builder). |
 
 ---
