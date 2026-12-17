@@ -134,6 +134,7 @@ Open-source and commercial tools that enable GRC Engineering practices — polic
 | [**How to Harden**](https://github.com/grcengineering/how-to-harden) | Community-developed open-source hardening guides focused on cloud services and integration / supply-chain attack prevention. |
 | [**Open Source Cybersecurity Training**](https://github.com/emreugurlu/open-security-training) | Free SCORM-compatible interactive security & privacy training modules — phishing, CEO fraud, secure coding, and more ([live demo](https://emreugurlu.github.io/open-security-training/)). |
 | [**GRC Engineering Lab Builder**](https://grc.engineering/grc_engineering_lab_builder/) | Static-site generator for hyper-personalized GRC engineering lab prompts (Claude, ChatGPT, Gemini-compatible) — [source](https://github.com/grcengineering/grc_engineering_lab_builder). |
+| [**DoraFolio EBA DORA RoI Validator**](https://github.com/zybric/dorafolio-roi-action) | MIT-licensed, zero-dependency GitHub Action validating EU DORA Register of Information (ITS 2024/2956) xBRL-CSV archives offline in CI with SARIF 2.1.0 output ([Marketplace](https://github.com/marketplace/actions/dorafolio-eba-dora-roi-validator)). |
 
 ---
 
