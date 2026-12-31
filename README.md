@@ -134,6 +134,7 @@ Open-source and commercial tools that enable GRC Engineering practices — polic
 | [**How to Harden**](https://github.com/grcengineering/how-to-harden) | Community-developed open-source hardening guides focused on cloud services and integration / supply-chain attack prevention. |
 | [**Open Source Cybersecurity Training**](https://github.com/emreugurlu/open-security-training) | Free SCORM-compatible interactive security & privacy training modules — phishing, CEO fraud, secure coding, and more ([live demo](https://emreugurlu.github.io/open-security-training/)). |
 | [**GRC Engineering Lab Builder**](https://grc.engineering/grc_engineering_lab_builder/) | Static-site generator for hyper-personalized GRC engineering lab prompts (Claude, ChatGPT, Gemini-compatible) — [source](https://github.com/grcengineering/grc_engineering_lab_builder). |
+| [**BackupCert**](https://github.com/zybric/backupcert) | Open-source (MIT), zero-egress CLI that runs local PostgreSQL restore drills inside a `--network none` Docker container and outputs offline-verifiable Ed25519 compliance evidence (SOC 2 A1.3, ISO 27001 8.13, DORA Art. 12, NIS2 4.2.6). |
 
 ---
 
